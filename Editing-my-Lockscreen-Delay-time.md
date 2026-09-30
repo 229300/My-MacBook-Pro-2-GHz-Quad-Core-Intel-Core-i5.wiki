@@ -7,12 +7,18 @@ sysadminctl -screenLock status
 ## Outputs:
 <img width="1182" height="220" alt="image" src="https://github.com/user-attachments/assets/22695c96-7c32-4e60-b43b-d9bebb122ad9" />
 
-## 4. The default time was `300 seconds : 5 minutes`
+## 4. The default time was: `300 seconds : 5 minutes`
 ## 5. To Change it Run:
 ```
 sysadminctl -screenLock 60 -password -
 ```
-## I will be prompted for my System Administrator Password
-## Check the Status once more to ensure the change:
+## 6. I will be prompted for my System Administrator Password
+## 7. Check the Status once more to ensure the change:
 ## Outputs:
 <img width="1182" height="209" alt="image" src="https://github.com/user-attachments/assets/a8e19839-b802-4052-9134-a6f7870c8df1" />
+
+***
+
+## 1. That was just an example.
+## 2. The time I truly want is: `4 minutes : 240 seconds`
+## 3. Proper Flow looks like:
