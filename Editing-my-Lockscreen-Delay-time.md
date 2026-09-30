@@ -13,5 +13,6 @@ sysadminctl -screenLock status
 sysadminctl -screenLock 60 -password -
 ```
 ## I will be prompted for my System Administrator Password
+## Check the Status once more to ensure the change:
 ## Outputs:
 <img width="1182" height="209" alt="image" src="https://github.com/user-attachments/assets/a8e19839-b802-4052-9134-a6f7870c8df1" />
