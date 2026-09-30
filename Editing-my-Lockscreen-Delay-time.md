@@ -15,10 +15,11 @@ sysadminctl -screenLock 60 -password -
 ## 6. I will be prompted for my System Administrator Password
 ## 7. Check the Status once more to ensure the change:
 ## Outputs:
-<img width="1182" height="209" alt="image" src="https://github.com/user-attachments/assets/a8e19839-b802-4052-9134-a6f7870c8df1" />
+<img width="1182" height="298" alt="image" src="https://github.com/user-attachments/assets/21a9d8c5-392f-482e-8dfd-31dd044a3b77" />
 
 ***
 
 ## 1. That was just an example.
 ## 2. The time I truly want is: `4 minutes : 240 seconds`
 ## 3. Proper Flow looks like:
+<img width="1182" height="315" alt="image" src="https://github.com/user-attachments/assets/7b4e8f85-19ba-47eb-a3cd-b687e29f396a" />
